@@ -1,0 +1,6 @@
+n1=int(input())
+a=list(map(int,input().split()))
+n2=int(input())
+b=list(map(int,input().split()))
+print("Union",*set(a)|set(b))
+print("Intersection",*set(a)&set(b))
